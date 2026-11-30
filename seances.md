@@ -49,6 +49,7 @@
 
 # Séance Mobilité | Maison | Mobilité course à pied | 12-15 min
 
+> Cette séance ne s'ouvre pas toute seule : choisis-la en haut de l'écran.
 > Les jours de repos (mardi, vendredi, dimanche) ou le soir après une sortie, 2 à 3 fois par semaine. Pas juste avant la VMA.
 > Étirements tenus sans à-coups, tu respires lentement. Tension modérée, jamais de douleur.
 > Hanche droite : évite de croiser la jambe droite devant toi en tirant vers l'intérieur (ça comprime le côté extérieur de la hanche).
