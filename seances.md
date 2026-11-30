@@ -1,6 +1,6 @@
-# Séance A | Lundi | Jambes, fessiers, gainage | 55-60 min
+# Séance A | Lundi | Jambes, fessiers, gainage | 65-70 min
 
-> Hanche droite : si la douleur côté extérieur revient pendant les fentes, tu coupes et tu repasses en version allégée (pont bilatéral, leg press -20 %, isométrie d'abduction à l'élastique 5 x 30 s).
+> Hanche droite : si la douleur côté extérieur revient pendant les fentes ou le soulevé de terre unilatéral, tu coupes et tu repasses en version allégée (pont bilatéral, leg press -20 %, isométrie d'abduction à l'élastique 5 x 30 s).
 > Machine prise : dans chaque groupe, l'ordre est libre.
 
 ## Échauffement : cardio + tapis
@@ -8,6 +8,7 @@
 
 ## Groupe 1 : zone poids libres
 - [fentes] Fentes arrière avec haltères | 3 x 8 / jambe | 1'30 | Buste droit, genou avant au-dessus du pied, genou arrière qui frôle le sol. | 8-10
+- [sdt-uni] Soulevé de terre roumain unilatéral | 3 x 8 / jambe | 1' | Haltère dans la main opposée à la jambe d'appui. Genou d'appui légèrement fléchi, dos plat, bassin face au sol. Descends jusqu'à sentir l'étirement des ischios, remonte en poussant la hanche vers l'avant. Équilibre qui lâche : main libre sur un banc. | 10-12
 - [pont] Pont fessier unilatéral au sol lesté | 3 x 10 / jambe | 1' | Disque posé sur la hanche, tenu à la main. 1 s de pause en haut, bassin bien à plat.
 - [planche-lat] Planche latérale, jambe du haut levée | 3 x 20-30 s / côté | 30" | Sur tapis. Jambe du bas tendue, corps aligné, bassin haut.
 - [deadbug] Dead bug | 3 x 8 / côté | 45" | Dos plaqué au sol, bras et jambe opposés descendent lentement, tu souffles en descendant.
@@ -16,7 +17,6 @@
 - [legpress] Leg press | 4 x 8-10 | 1'30 | 1 série légère avant. Pieds hauts, un peu plus larges que les épaules, pousser par les talons.
 - [mollets] Mollets sur leg press | 3 x 15 | 45" | Enchaîne sur la même machine. Avant du pied sur le bord bas du plateau, talons dans le vide, genoux souples. Butées en place.
 - [legcurl] Prone leg curl | 3 x 10-12 | 1' | Descente lente 3 s.
-- [legext] Leg extension | 2 x 15 | 45" | Monte en 1 s, redescends en 2 s.
 - [abducteur] Hip abductor | 3 x 12-15 | 45" | 1 s de pause jambes ouvertes, retour lent 2 s.
 - [abdo] Abdominal (machine) | 2 x 15 | 45" | Enroule le buste, souffle en descendant, pas d'élan.
 - [lombaire] Lombaire | 3 x 12 | 45" | Mouvement contrôlé, pas d'hyperextension en haut.
@@ -46,3 +46,24 @@
 ## Groupe 3 : lombaires et gainage, en alternance
 - [lombaire] Lombaire | 2 x 15 | 30" | Mouvement contrôlé, pas d'hyperextension en haut.
 - [planche] Planche frontale | 2 x 30-40 s | 30" | Sur tapis. Coudes sous les épaules, fessiers et abdos serrés, bassin neutre.
+
+# Séance Mobilité | Maison | Mobilité course à pied | 12-15 min
+
+> Les jours de repos (mardi, vendredi, dimanche) ou le soir après une sortie, 2 à 3 fois par semaine. Pas juste avant la VMA.
+> Étirements tenus sans à-coups, tu respires lentement. Tension modérée, jamais de douleur.
+> Hanche droite : évite de croiser la jambe droite devant toi en tirant vers l'intérieur (ça comprime le côté extérieur de la hanche).
+
+## Colonne et hanches
+- [mob-chat] Chat-vache | 1 x 10 | - | À quatre pattes sur le tapis. Dos rond en soufflant, dos creux en inspirant, lentement.
+- [mob-psoas] Fente basse, étirement fléchisseurs de hanche | 2 x 30 s / côté | - | Genou arrière sur le tapis, serre le fessier de la jambe arrière, bassin rentré, bras du même côté levé. Tu avances le bassin sans cambrer.
+- [mob-9090] Hanches 90/90, transitions | 1 x 8 / côté | - | Assis, jambes pliées à 90°. Bascule les genoux d'un côté à l'autre, buste droit, mains au sol derrière si besoin.
+- [mob-fessier] Étirement fessier allongé (figure 4) | 2 x 30 s / côté | - | Sur le dos, cheville posée sur le genou opposé, tire la cuisse vers toi. Version douce pour la hanche droite.
+
+## Jambes et chevilles
+- [mob-cheville] Genou au mur (cheville) | 2 x 10 / côté | - | Pied à une main du mur, talon collé au sol, pousse le genou vers le mur dans l'axe du 2e orteil. Recule le pied quand ça devient facile.
+- [mob-mollet] Mollet au mur, jambe tendue puis genou plié | 2 x 30 s / côté | - | 30 s jambe arrière tendue (mollet), puis 30 s genou plié (soléaire), talon toujours au sol.
+- [mob-ischios] Ischios à l'élastique | 2 x 30 s / côté | - | Sur le dos, élastique sous le pied, jambe presque tendue. Monte jusqu'à la tension, l'autre jambe reste au sol.
+
+## Haut du dos
+- [mob-livre] Rotation thoracique en livre ouvert | 1 x 8 / côté | - | Allongé sur le côté, genoux pliés à 90°. Ouvre le bras du dessus vers l'arrière en suivant la main des yeux, genoux collés.
+- [mob-ballon] Extension sur le ballon | 1 x 45 s | - | Dos allongé sur le gros ballon, mains derrière la tête, laisse le haut du dos s'ouvrir. Respire lentement.
