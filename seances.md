@@ -1,7 +1,6 @@
 # Séance A | Lundi | Jambes, fessiers, gainage | 65-70 min
 
-> Hanche droite : si la douleur côté extérieur revient pendant les fentes ou le soulevé de terre unilatéral, tu coupes et tu repasses en version allégée (pont bilatéral, leg press -20 %, isométrie d'abduction à l'élastique 5 x 30 s).
-> Machine prise : dans chaque groupe, l'ordre est libre.
+> Hanche droite : si la douleur côté extérieur revient, tu coupes et tu passes en version allégée.
 
 ## Échauffement : cardio + tapis
 - [echauf-a] Échauffement | 1 x 12 min | - | 5 min de vélo ou rameur facile. Balancements de jambes (10 / jambe), cercles de chevilles. Puis 12 ponts fessiers, 6 fentes arrière / jambe, 10 squats au poids du corps.
@@ -23,10 +22,7 @@
 
 # Séance B | Jeudi | Haut du corps, gainage | 55-60 min
 
-> Objectif force. Méthode 3/7 (row, biceps, triceps) : 1 série = 1 bloc 3-4-5-6-7 reps avec 15 s de pause entre chaque, chrono en main. Le minuteur de l'app lance les 2'30 entre les blocs.
-> Alternances : tractions et dips (4 tours), rear delt et pec fly (3 tours), lombaire et planche (2 tours). Une série de l'un, repos, une série de l'autre, repos.
-> Progression 3/7 : si tu cales sur le dernier bloc, garde la charge. Monte d'un cran quand tous les blocs sont complets 2 séances de suite.
-> Tractions et dips : monte d'un cran quand tu fais 4 x 6 avec 1 rep en réserve. Si tu perds plus de 2 reps en tractions d'un tour à l'autre, passe le repos après les dips à 1'30. Autres exercices : haut de la fourchette sur toutes les séries.
+> Méthode 3/7 (row, biceps, triceps) : blocs de 3-4-5-6-7 reps, 15 s de pause entre chaque.
 
 ## Échauffement : cardio
 - [rameur] Rameur | 1 x 8 min | - | Allure facile, monte progressivement. Finis par 10 grands cercles de bras.
@@ -49,10 +45,7 @@
 
 # Séance Mobilité | Maison | Mobilité course à pied | 12-15 min
 
-> Cette séance ne s'ouvre pas toute seule : choisis-la en haut de l'écran.
-> Les jours de repos (mardi, vendredi, dimanche) ou le soir après une sortie, 2 à 3 fois par semaine. Pas juste avant la VMA.
-> Étirements tenus sans à-coups, tu respires lentement. Tension modérée, jamais de douleur.
-> Hanche droite : évite de croiser la jambe droite devant toi en tirant vers l'intérieur (ça comprime le côté extérieur de la hanche).
+> Jours de repos ou soir après une sortie, jamais avant la VMA. Sans douleur, sans à-coups.
 
 ## Colonne et hanches
 - [mob-chat] Chat-vache | 1 x 10 | - | À quatre pattes sur le tapis. Dos rond en soufflant, dos creux en inspirant, lentement.
