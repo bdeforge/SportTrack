@@ -1,0 +1,77 @@
+# Fusion automatique des mises à jour du plan des séances.
+# Une pull request est fusionnée sans intervention si :
+#   - elle est ouverte par bdeforge depuis une branche de ce dépôt (pas un fork), et n'est pas un brouillon ;
+#   - elle ne modifie QUE seances.md ;
+#   - seances.md passe le contrôle (.github/scripts/check-seances.js, même parseur que l'app).
+# Toute autre pull request (modif de l'app, du workflow...) reste à fusionner à la main.
+# Prérequis : Settings > Actions > General > Workflow permissions = "Read and write permissions".
+
+name: Fusion auto du plan
+
+on:
+  pull_request:
+    types: [opened, synchronize, reopened, ready_for_review]
+    paths:
+      - "seances.md"
+      - "index.html"
+      - ".github/**"
+
+concurrency:
+  group: auto-merge-${{ github.event.pull_request.number }}
+  cancel-in-progress: true
+
+jobs:
+  check:
+    name: Contrôle de seances.md
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+      - name: Vérifier le plan
+        run: |
+          git show "origin/${{ github.base_ref }}:seances.md" > "$RUNNER_TEMP/base.md" 2>/dev/null || true
+          node .github/scripts/check-seances.js seances.md "$RUNNER_TEMP/base.md"
+
+  merge:
+    name: Fusion automatique
+    needs: check
+    if: >-
+      github.event.pull_request.user.login == 'bdeforge' &&
+      github.event.pull_request.head.repo.full_name == github.repository &&
+      github.event.pull_request.draft == false
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pull-requests: write
+      pages: write
+    env:
+      GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      REPO: ${{ github.repository }}
+      PR: ${{ github.event.pull_request.number }}
+    steps:
+      - name: Vérifier que seul seances.md est modifié
+        id: files
+        run: |
+          files=$(gh api "repos/$REPO/pulls/$PR/files" --paginate --jq '.[].filename' | sort -u)
+          echo "Fichiers modifiés :"; echo "$files"
+          if [ "$files" = "seances.md" ]; then
+            echo "ok=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "ok=false" >> "$GITHUB_OUTPUT"
+            echo "::notice::D'autres fichiers que seances.md sont modifiés : fusion manuelle."
+          fi
+      - name: Fusionner la pull request
+        if: steps.files.outputs.ok == 'true'
+        run: gh pr merge "$PR" --repo "$REPO" --merge --delete-branch
+      - name: Relancer la publication de l'app
+        if: steps.files.outputs.ok == 'true'
+        run: |
+          gh api -X POST "repos/$REPO/pages/builds" >/dev/null \
+            && echo "Publication relancée." \
+            || echo "::notice::Publication non relancée par l'API, elle devrait partir d'elle-même après la fusion."
